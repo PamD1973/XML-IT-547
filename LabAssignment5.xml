@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<library> 
+    <book>
+        <title>Anatomy Of Equine Bodywork</title>
+    
+    <author>
+        <firstName>Debranne</firstName>
+        <lastName>Pattillo</lastName>
+    </author>
+    
+    <publicationYear>2019</publicationYear>
+    
+    <genre name="non-fiction">
+        <subgenre>equine health and care</subgenre>
+    </genre>
+    
+    <publisher>
+        <name>EQUI-INK</name>
+        <location>Napa, CA USA</location>
+    </publisher>
+    
+    <isbn>13:978-1-7321359-1-8</isbn>
+    </book>
+
+    <book>
+        <title>VETKIN Medical Taping Concept: Kinesiology Taping For Horses</title>
+    
+    <author>
+        <firstName>Renate</firstName>
+        <lastName>Ettl</lastName>
+    </author>
+    
+    <publicationYear>2023</publicationYear>
+    
+    <genre name="non-fiction">
+        <subgenre>medical/veterinary medicine and sports</subgenre>
+    </genre>
+    
+    <publisher>
+        <name>Thysol Group</name>
+        <location>Netherlands</location>
+    </publisher>
+    
+    <isbn>978-90-825826-8-0</isbn>
+    </book>
+
+    <book>
+        <title>The Complete Guide To Kinesiology Taping For Horses</title>
+    
+    <author>
+        <firstName>Katja</firstName>
+        <lastName>Bredlau-Morich</lastName>
+    </author>
+    
+    <publicationYear>2017</publicationYear>
+    
+    <genre name="non-fiction">
+        <subgenre>medical/veterinary medicine and sports</subgenre>
+    </genre>
+    
+    <publisher>
+        <name>Trafalgar Square Books</name>
+        <location>North Pomfiret, Vermont USA</location>
+    </publisher>
+    
+    <isbn>978-1-57076-861-3</isbn>
+    </book>
+
+    <book>
+        <title>The Well Adjusted Horse</title>
+    
+    <author>
+        <firstName>Daniel</firstName>
+        <lastName>Kamen D.C.</lastName>
+    </author>
+    
+    <publicationYear>1999</publicationYear>
+    
+    <genre name="non-fiction">
+        <subgenre>equine chiropractic</subgenre>
+    </genre>
+    
+    <publisher>
+        <name>Three Boys Press</name>
+        <location>Buffalo Grove, IL USA</location>
+    </publisher>
+    
+    <isbn>978-1571290632</isbn>
+    </book>
+
+    <book>
+        <title>The Well Adjusted Dog</title>
+    
+    <author>
+        <firstName>Daniel</firstName>
+        <lastName>Kamen D.C.</lastName>
+    </author>
+    
+    <publicationYear>1996</publicationYear>
+    
+    <genre name="non-fiction">
+        <subgenre>canine chiropractic</subgenre>
+    </genre>
+    
+    <publisher>
+        <name>Three Boys Press</name>
+        <location>Buffalo Grove, IL USA</location>
+    </publisher>
+    
+    <isbn>978-0-578-57432-5</isbn>
+    </book>
+
+</library>
